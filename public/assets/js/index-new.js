@@ -850,7 +850,6 @@ function initVisualFilter() {
           $('.toggle-row .btn-normal').addClass('not-active');
           $(this).addClass('active');
           $(this).removeClass('not-active');
-          // Cookies.set("filter", "all", { expires: 1 });
           setTimeout(function() {
             $('.mouse-pos-list-image li, .mouse-pos-list-image-wrap li, .work-tiles li').addClass('visible');
           }, 300);
@@ -863,7 +862,6 @@ function initVisualFilter() {
           $('.toggle-row .btn-normal').addClass('not-active');
           $(this).addClass('active');
           $(this).removeClass('not-active');
-          // Cookies.set("filter", "design", { expires: 1 });
           setTimeout(function() {
             $('.mouse-pos-list-image li, .mouse-pos-list-image-wrap li, .work-tiles li').removeClass('visible');
             $('.mouse-pos-list-image li.design, .mouse-pos-list-image-wrap li.design, .work-tiles li.design').addClass('visible');
@@ -877,7 +875,6 @@ function initVisualFilter() {
           $('.toggle-row .btn-normal').addClass('not-active');
           $(this).addClass('active');
           $(this).removeClass('not-active');
-          // Cookies.set("filter", "development", { expires: 1 });
           setTimeout(function() {
             $('.mouse-pos-list-image li, .mouse-pos-list-image-wrap li, .work-tiles li').removeClass('visible');
             $('.mouse-pos-list-image li.development, .mouse-pos-list-image-wrap li.development, .work-tiles li.development').addClass('visible');
@@ -908,7 +905,7 @@ function initVisualFilter() {
       } else {
           $('.grid-row .btn-normal').removeClass('active');
           $('.grid-row .btn-normal').addClass('not-active');
-          Cookies.set("view", "rows", { expires: 14 });
+          document.cookie = "view=rows; Max-Age=1209600; Path=/; SameSite=Lax; Secure";
           $(this).addClass('active');
           $(this).removeClass('not-active');
           setTimeout(function() {
@@ -922,7 +919,7 @@ function initVisualFilter() {
       } else {
           $('.grid-row .btn-normal').removeClass('active');
           $('.grid-row .btn-normal').addClass('not-active');
-          Cookies.set("view", "columns", { expires: 14 });
+          document.cookie = "view=columns; Max-Age=1209600; Path=/; SameSite=Lax; Secure";
           $(this).addClass('active');
           $(this).removeClass('not-active');
           setTimeout(function() {
@@ -943,7 +940,7 @@ function initVisualFilter() {
 function initCookieViews() {
   // Set cookie for columns/rows view
   // https://www.youtube.com/watch?v=rfwiyBoVwdQ&ab_channel=TimothyRicks
-  if (Cookies.get("view") == "columns") {
+  if (document.cookie.split("; ").includes("view=columns")) {
     $('.grid-row .rows-btn').removeClass('active');
     $('.grid-row .columns-btn').addClass('active');
     $('#work .grid-rows-part').removeClass('visible');
