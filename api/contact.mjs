@@ -59,7 +59,7 @@ async function readFields(request) {
 
 async function sendMessage({ name, email, company, service, message }, key) {
   const body = JSON.stringify({
-    from: "Portfólio <contato@theuxdev.uk>",
+    from: "Portfólio <contato@portfolio.theuxdev.uk>",
     to: [destination],
     reply_to: email,
     subject: "Contato pelo portfólio · theuxdev.uk",

@@ -40,6 +40,7 @@ test("contact endpoint", async (t) => {
   const [url, options] = send.mock.calls[0].arguments;
   const body = JSON.parse(options.body);
   assert.equal(url, "https://api.resend.com/emails");
+  assert.equal(body.from, "Portfólio <contato@portfolio.theuxdev.uk>");
   assert.deepEqual(body.to, ["info@theuxdev.uk"]);
   assert.equal(body.reply_to, valid.email);
   assert.equal(body.html, undefined);

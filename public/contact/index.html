@@ -222,10 +222,10 @@
       </div>
       <div class="row once-in">
          <div class="flex-col">
-            <form action="/contact/" class="form" data-contact-form="" enctype="multipart/form-data" method="post">
-               <div aria-hidden="true" class="website-field">
-                  <label class="label" for="form-tel">Telefone</label>
-                  <input autocomplete="off" class="field" id="form-tel" name="tel" tabindex="-1" type="text"/>
+            <form action="/api/contact/" class="form" data-contact-form="" method="post">
+               <div aria-hidden="true" class="website-field" hidden>
+                  <label class="label" for="form-website">Site</label>
+                  <input autocomplete="off" class="field" id="form-website" name="tel" tabindex="-1" type="text"/>
                </div>
                <div class="form-col">
                   <h5>01</h5>
@@ -257,12 +257,12 @@
                      <div class="btn-click magnetic" data-strength="100" data-strength-text="50">
                         <div class="btn-fill"></div>
                         <span class="btn-text">
-                           <input class="form-btn" name="submit" type="submit" value="Criar e-mail"/>
+                           <input class="form-btn" type="submit" value="Enviar"/>
                         </span>
                      </div>
                   </div>
                </div>
-            <p aria-live="polite" data-contact-status="" role="status">Ao continuar, seu aplicativo de e-mail abrirá com a mensagem preenchida. Você conclui o envio por lá.</p></form>
+            <p aria-live="polite" data-contact-status="" role="status">Vou responder pelo e-mail que você informar.</p></form>
          </div>
          <div class="flex-col">
             <h5>Contato direto</h5>
