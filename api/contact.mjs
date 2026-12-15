@@ -2,7 +2,7 @@ import { createHash } from "node:crypto";
 import { isIP } from "node:net";
 
 const origin = "https://www.theuxdev.uk";
-const destination = "matheusbsalves@gmail.com";
+const destination = "info@theuxdev.uk";
 const maxBytes = 8192;
 const limits = { name: 150, email: 150, company: 150, service: 150, message: 1500, tel: 0 };
 const emailPattern = /^[a-z0-9_+%'-]+(?:\.[a-z0-9_+%'-]+)*@(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z]{2,63}$/i;
@@ -59,7 +59,7 @@ async function readFields(request) {
 
 async function sendMessage({ name, email, company, service, message }, key) {
   const body = JSON.stringify({
-    from: "Portfólio <onboarding@resend.dev>",
+    from: "Portfólio <contato@theuxdev.uk>",
     to: [destination],
     reply_to: email,
     subject: "Contato pelo portfólio · theuxdev.uk",

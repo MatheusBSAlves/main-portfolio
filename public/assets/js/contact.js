@@ -22,7 +22,7 @@ document.addEventListener("submit", (event) => {
   ].join("\r\n");
 
   const status = form.querySelector("[data-contact-status]");
-  const draftUrl = `mailto:matheusbsalves@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-  status.textContent = "Seu aplicativo de e-mail será aberto com o rascunho. Conclua o envio por lá. Se ele não abrir, escreva para matheusbsalves@gmail.com.";
+  const draftUrl = `mailto:info@theuxdev.uk?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  status.textContent = "Seu aplicativo de e-mail será aberto com o rascunho. Conclua o envio por lá. Se ele não abrir, escreva para info@theuxdev.uk.";
   window.location.href = draftUrl;
 }, true);
